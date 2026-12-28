@@ -4,7 +4,7 @@ This repository contains the source code for Ian Escalante's professional portfo
 
 ## 🛠️ Project Overview
 - **Local Host URL**: `http://portfolio.test` (Laragon setup)
-- **Staging / Live Preview**: `https://ianescalante-ph.vercel.app`
+- **Live portfolio**: `https://ianescalante.vercel.app/`
 - **GitHub Repository**: `ayansuperdev/ianescalante.ph`
 - **Main Stack**: HTML5, CSS3 (Gold & Dark Obsidian Theme), JavaScript ES6, Custom SVG/PNG Assets, FontAwesome.
 

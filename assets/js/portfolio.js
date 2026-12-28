@@ -607,19 +607,19 @@ function initFeaturedWork() {
       focus: "Connected workflows", delivery: "Plugins & integrations"
     },
     {
-      title: "Cruise Brisbane River", logo: "CRUISE", type: "Tourism & Booking", status: "In build",
+      title: "Cruise Brisbane River", logo: "CRUISE", type: "Tourism & Booking", status: "Live",
       categories: ["WordPress", "Integrations"],
       tags: ["Custom Blocks", "Rezdy API", "Responsive UI"],
-      summary: "A tourism experience website with editable cruise content, interactive filters, booking integration, and responsive layouts.",
-      details: "Designed to make cruise discovery and booking easier while giving the site team flexible control over experience content through custom WordPress blocks.",
+      summary: "Visitors can filter cruises, book through Rezdy or request a private charter guide.",
+      details: "I built editable WordPress blocks and a private charter landing page. Gravity Forms connects guide requests to the sales team.",
       focus: "Booking experience", delivery: "Custom WordPress"
     },
     {
-      title: "Clark Partners", logo: "Clark Partners", type: "Property Agency", status: "In build",
+      title: "Clark Partners", logo: "Clark Partners", type: "Property Agency", status: "Live",
       categories: ["WordPress", "Real Estate"],
       tags: ["ACF Blocks", "Gutenberg", "Calculators"],
-      summary: "A modern real-estate website with editable Gutenberg blocks, finance calculators, appraisal flows, and responsive layouts.",
-      details: "A flexible agency website system using reusable ACF-powered blocks, interactive finance tools, and streamlined property appraisal journeys.",
+      summary: "A WordPress property site with rental search, finance calculators and appraisal requests.",
+      details: "I built reusable ACF blocks for the agency and updated the rental feed display so leased properties stay out of the available listings.",
       focus: "Editable content system", delivery: "Theme engineering"
     },
     {
@@ -635,7 +635,7 @@ function initFeaturedWork() {
       categories: ["WordPress", "Real Estate"],
       tags: ["WordPress", "Listings", "Custom Layouts"],
       summary: "A modern real-estate agency website showcasing property listings, market appraisals, and client search tools.",
-      details: "A polished brokerage experience focused on listing discovery, local market authority, and clear lead pathways for buyers and sellers.",
+      details: "I connected property search with enquiry workflows and updated a Make automation so the team receives callback preferences with new leads.",
       focus: "Property marketing", delivery: "Website development"
     },
     {
@@ -714,14 +714,14 @@ function initFeaturedWork() {
   {
   "title": "Cruise Brisbane River",
   "image": "assets/images/logos/cruise brisbane river.png",
-  "url": "",
+  "url": "https://cruisebrisbaneriver.com.au/",
   "modal": "modal-cruisebrisbane",
   "company": "SalesCreators"
   },
   {
   "title": "Clark Partners",
   "image": "assets/images/logos/Clark Partners RGB.png",
-  "url": "",
+  "url": "https://clarkpartners.com.au/",
   "modal": "modal-clarkpartners",
   "company": "SalesCreators"
   },
